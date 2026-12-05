@@ -67,7 +67,7 @@ Essa vivência me deu capacidade analítica para lidar com **grandes volumes de 
 
 **Linguagens**
 
-[![Linguagens](https://skillicons.dev/icons?i=ts,js,cs,py&perline=8)](#)
+[![Linguagens](https://skillicons.dev/icons?i=ts,js,java,py&perline=8)](#)
 
 **Back-end**
 
