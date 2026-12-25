@@ -92,6 +92,13 @@ Essa vivência me deu capacidade analítica para lidar com **grandes volumes de 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="Images/trophypulse-app-icon-1024.png" alt="Trophy Pulse Aplicativo" height="100" />
+      <h3>🏆 Trophy Pulse (Steam Achievement)</h3>
+      <p>Notificações de conquistas da Steam no estilo PlayStation 5 para Linux. Rastreamento 100% local (sem API Key), overlay transparente click-through, áudio personalizado e histórico em SQLite.</p>
+      <p><b>Foco:</b> Conquistas · Jogos · Steam</p>
+      <p><a href="https://github.com/TrophyPulseApp/TrophyPulse">Ver repositório →</a></p>
+    </td>
+    <td width="50%" valign="top">
       <img src="Images/rfid-almoxarifado.png" alt="RFID Almoxarifado" height="100" />
       <h3>🏷️ RFID Almoxarifado</h3>
       <p>Projeto-base para o setor de TI da empresa, voltado à impressão e ao uso de etiquetas RFID no controle de ativos do almoxarifado.</p>
